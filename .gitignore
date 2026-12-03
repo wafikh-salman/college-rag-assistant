@@ -1,0 +1,31 @@
+# Python virtual environments
+.venv/
+backend/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow a safe example environment file
+!.env.example
+
+# Django database
+backend/db.sqlite3
+
+# Uploaded documents
+backend/media/
+
+# Local vector database
+backend/chroma_db/
+
+# React dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Testing and editor files
+.pytest_cache/
+.vscode/
